@@ -1,6 +1,6 @@
 # makecap.py
 
-Este script de Python utiliza Selenium para descargar imágenes de una página web, simulando scrolls para cargar contenido dinámico, y luego las convierte a un archivo CBZ.
+Este script de Python utiliza Selenium para descargar imágenes de una página web concreta, simulando scrolls para cargar contenido dinámico, y luego las convierte a un archivo CBZ.
 
 ## Requisitos
 
